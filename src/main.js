@@ -5,11 +5,11 @@ document.querySelector('#app').innerHTML = `
 
     <aside class="sidebar">
       <div class="brand">
-        <div class="brand-mark">Z</div>
-        <div>
-          <h1>ZAREG</h1>
-          <span>INTELLIGENT TRADING</span>
-        </div>
+        <img
+          class="brand-logo"
+          src="./IMG-20261227-WA9013.jpg"
+          alt="ZAREG Original Logo"
+        />
       </div>
 
       <div class="nav-label">MAIN MENU</div>
