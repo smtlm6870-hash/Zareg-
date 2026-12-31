@@ -1,0 +1,6 @@
+{
+  "appId": "com.zareg.trading",
+  "appName": "ZAREG",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
